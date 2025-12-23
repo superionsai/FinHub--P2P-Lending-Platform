@@ -1,0 +1,42 @@
+# OS
+Thumbs.db
+ehthumbs.db
+.DS_Store
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+bin/
+obj/
+*.exe
+*.dll
+*.o
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# C++/CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Data (avoid committing large datasets)
+data/
+data/*.csv
+
+# Logs
+*.log
+
+# Git LFS metadata (if used)
+.gitattributes
